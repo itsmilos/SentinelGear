@@ -58,4 +58,4 @@ src/
 
 Author
 
-Milos Lazendic — github.com/itsmilos
+Milos Lazendic - github.com/itsmilos
